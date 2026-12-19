@@ -14,8 +14,12 @@
   },
   "redirects": [
     {
+      "source": "/capabilities/routines",
+      "destination": "/capabilities/jobs"
+    },
+    {
       "source": "/capabilities/scheduling",
-      "destination": "/capabilities/routines"
+      "destination": "/capabilities/jobs"
     }
   ],
   "navigation": {
@@ -38,7 +42,7 @@
               "capabilities/file-system",
               "capabilities/code",
               "capabilities/sites",
-              "capabilities/routines",
+              "capabilities/jobs",
               "capabilities/memory",
               "capabilities/email"
             ]
