@@ -73,11 +73,6 @@
           "icon": "plug"
         },
         {
-          "anchor": "Playbooks",
-          "href": "https://getjuno.com/playbooks",
-          "icon": "book-open"
-        },
-        {
           "anchor": "App",
           "href": "https://app.getjuno.com",
           "icon": "right-to-bracket"
